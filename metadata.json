@@ -1,0 +1,8 @@
+{
+  "name": "SmartBudget – Smart Financial Literacy and Budget Planner for Public",
+  "description": "A bilingual (English & Kannada) household budget planner, savings tracker, Indian government schemes explorer, and financial literacy companion designed for ordinary Indian families.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
